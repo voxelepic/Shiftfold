@@ -1,0 +1,34 @@
+# Local builds and generated files
+/target/
+/gen/
+/node_modules/
+/.cargo/
+/frontend/assets/Satoshi-Variable.woff2
+/frontend/assets/Supreme-Variable.woff2
+*.log
+*.zip
+*.exe
+*.pdb
+/*.png
+__pycache__/
+
+# Only ship source JSON. Account exports and runtime state are local.
+*.json
+!/tauri.conf.json
+*.jsonl
+*.db
+*.sqlite*
+*.bin
+*.bak
+*.pem
+*.key
+.env*
+.codex/
+fixture/
+profiles/
+accounts/
+backups/
+removed/
+migration/
+secrets/
+*.flag

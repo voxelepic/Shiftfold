@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="425" height="100" viewBox="0 0 425 100" role="img" aria-label="Shiftfold">
+  <defs>
+    <linearGradient id="upper" x1="0" y1="0" x2="1" y2=".25">
+      <stop stop-color="#ff8422"/><stop offset=".56" stop-color="#ffb342"/><stop offset="1" stop-color="#ffe187"/>
+    </linearGradient>
+    <linearGradient id="fold" gradientUnits="userSpaceOnUse" x1="14" y1="35" x2="86" y2="65">
+      <stop stop-color="#b42a12"/><stop offset=".36" stop-color="#ff6525"/><stop offset=".62" stop-color="#ff5540"/><stop offset="1" stop-color="#b31240"/>
+    </linearGradient>
+    <linearGradient id="lower" x1="0" y1=".75" x2="1" y2="1">
+      <stop stop-color="#ff285d"/><stop offset="1" stop-color="#ff7130"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#fold)" d="M7 40C7 31 10 29 20 27L41.5 27 83 45Q93 49.5 93 60C93 69 90 71 80 73L58.5 73 17 55Q7 50.5 7 40Z"/>
+  <path fill="url(#upper)" d="M7 40C7 34 8 29 12 23L18 14Q23 6 33 6H94Q98 6 96 10L84 28Q81 33 74 33H22Q10 33 7 40Z"/>
+  <path fill="url(#lower)" d="M93 60C93 66 92 71 88 77L82 86Q77 94 67 94H6Q2 94 4 90L16 72Q19 67 26 67H78Q90 67 93 60Z"/>
+  <g fill="#17181c" fill-rule="evenodd" transform="translate(110 78) scale(.90) skewX(0) translate(0 -65)">
+    <path transform="translate(0)" d="M53 1H23C9 1 2 8 2 19C2 29 8 34 19 37L34 41C39 42.5 41 44 41 47.5C41 51.5 38 54 31 54H8L1 65H32C47 65 54 58 54 47C54 37 48 32 37 29L22 25C17 23.5 15 22 15 18.5C15 14.5 18 12 24 12H46Z"/>
+    <path transform="translate(59)" d="M2 65V6L14 -1V24Q19 17 29 17C40 17 45 24 45 36V65H33V38Q33 28 24 28Q14 28 14 40V65Z"/>
+    <path transform="translate(109)" d="M2 18H14V65H2ZM1 11L8 0H21L14 11Z"/>
+    <path transform="translate(129)" d="M6 65V28H0V18H6V16Q6 0 23 0H34L27 10H24Q18 10 18 16V18H29L23 28H18V65Z"/>
+    <path transform="translate(159)" d="M5 28H0L5 18V10L17 3V18H30L24 28H17V48Q17 55 24 55H32L26 65H22Q5 65 5 49Z"/>
+    <path transform="translate(192)" d="M6 65V28H0V18H6V16Q6 0 23 0H34L27 10H24Q18 10 18 16V18H29L23 28H18V65Z"/>
+    <path transform="translate(221)" d="M25 17C40 17 49 26 49 41.5S40 66 25 66 1 56 1 41.5 10 17 25 17ZM25 27.5C17 27.5 13 33 13 41.5S17 55.5 25 55.5 37 50 37 41.5 33 27.5 25 27.5Z"/>
+    <path transform="translate(274)" d="M2 65V6L14 -1V65Z"/>
+    <path transform="translate(292)" d="M37 24V6L49 -1V65H37V59Q32 66 22 66C9 66 1 56 1 41.5S9 17 22 17Q32 17 37 24ZM25 27.5C17 27.5 13 33 13 41.5S17 55.5 25 55.5 37 50 37 41.5 33 27.5 25 27.5Z"/>
+  </g>
+</svg>
